@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Apple, MoreVertical, Share, Smartphone, X } from "lucide-react";
 import { canPromptNatively, triggerNativeInstall } from "@/lib/pwaInstall";
 
-const SITE_URL = "velifytrades.com";
+const SITE_URL = "velifytradespro.com";
 
 function Step({ n, children }: { n: number; children: React.ReactNode }) {
   return (
@@ -48,7 +48,7 @@ function InstallModal({ onClose }: { onClose: () => void }) {
           <div className="p-5 sm:p-6">
             <div className="flex items-start justify-between gap-4 mb-2">
               <h3 className="text-[19px] font-bold leading-snug">
-                Install the VelifyTrades App
+                Install the VelifyTradesPro App
               </h3>
               <button
                 onClick={onClose}

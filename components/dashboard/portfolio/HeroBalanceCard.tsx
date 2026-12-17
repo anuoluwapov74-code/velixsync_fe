@@ -75,7 +75,7 @@ export default function HeroBalanceCard({ totalBalance, totalProfits, balance, i
         <div className="flex flex-col gap-1">
           <span className="text-[15px] font-bold leading-none">
             <span style={{ color: t.accent }}>Velify</span>
-            <span style={{ color: t.textPrimary }}>Trades</span>
+            <span style={{ color: t.textPrimary }}>TradesPro</span>
           </span>
           {isVerified && (
             <div className="flex items-center gap-1 text-xs font-semibold" style={{ color: t.accent }}>

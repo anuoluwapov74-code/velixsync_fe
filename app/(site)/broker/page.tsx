@@ -5,13 +5,13 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Broker Integrations — VelifyTrades",
-  description: "VelifyTrades integrates with E-Trade, Webull, TD Ameritrade, Interactive Brokers, Schwab, and more. Connect your existing broker account and start copy trading instantly.",
-  alternates: { canonical: "https://velifytrades.com/broker" },
+  title: "Broker Integrations — VelifyTradesPro",
+  description: "VelifyTradesPro integrates with E-Trade, Webull, TD Ameritrade, Interactive Brokers, Schwab, and more. Connect your existing broker account and start copy trading instantly.",
+  alternates: { canonical: "https://velifytradespro.com/broker" },
   openGraph: {
-    title: "Broker Integrations — VelifyTrades",
-    description: "Connect E-Trade, Webull, Schwab, and more to start copy trading on VelifyTrades.",
-    url: "https://velifytrades.com/broker",
+    title: "Broker Integrations — VelifyTradesPro",
+    description: "Connect E-Trade, Webull, Schwab, and more to start copy trading on VelifyTradesPro.",
+    url: "https://velifytradespro.com/broker",
   },
 };
 
@@ -32,7 +32,7 @@ export default function BrokerPartnership() {
             </h1>
             <p className="mt-6 text-gray-600 dark:text-gray-400 leading-relaxed max-w-xl mx-auto">
               You can be the first brokerage industry innovation. With
-              VelifyTrades, alongside your Traders and restart your profits
+              VelifyTradesPro, alongside your Traders and restart your profits
               manifold.
             </p>
             <div className="mt-10">
@@ -352,7 +352,7 @@ export default function BrokerPartnership() {
             </h2>
             <p className="mt-5 text-gray-600 dark:text-gray-400 leading-relaxed">
               Join the leading brokers who have already partnered with
-              VelifyTrades. Let&apos;s grow together.
+              VelifyTradesPro. Let&apos;s grow together.
             </p>
             <div className="mt-8">
               <Link
@@ -377,10 +377,10 @@ export default function BrokerPartnership() {
               hours.
             </p>
             <Link
-              href="mailto:support@velifytrades.com"
+              href="mailto:support@velifytradespro.com"
               className="text-green-700 dark:text-green-400 hover:text-green-800 dark:hover:text-green-300 font-medium transition"
             >
-              support@velifytrades.com
+              support@velifytradespro.com
             </Link>
           </div>
         </section>

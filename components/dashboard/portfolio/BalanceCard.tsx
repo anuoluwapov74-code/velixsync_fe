@@ -49,7 +49,7 @@ export default function BalanceCard({
           <div className="flex flex-col gap-1">
             <span className="text-[15px] font-bold leading-none">
               <span style={{ color: "#16a34a" }}>Velify</span>
-              <span className="text-white">Trades</span>
+              <span className="text-white">TradesPro</span>
             </span>
             {isVerified && (
               <div className="flex items-center gap-1 rounded-full px-2 py-0.5 w-fit" style={{ background: "rgba(22,163,74,0.15)" }}>

@@ -1,6 +1,6 @@
 ﻿import type { MetadataRoute } from "next";
 
-const BASE = "https://velifytrades.com";
+const BASE = "https://velifytradespro.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

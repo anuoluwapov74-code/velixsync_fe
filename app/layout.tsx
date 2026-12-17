@@ -19,16 +19,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://velifytrades.com"),
+  metadataBase: new URL("https://velifytradespro.com"),
   title: {
-    default: "VelifyTrades — Copy Futures, Options & Contracts with Precision",
-    template: "VelifyTrades | %s",
+    default: "VelifyTradesPro — Copy Futures, Options & Contracts with Precision",
+    template: "VelifyTradesPro | %s",
   },
   description:
-    "VelifyTrades is the premier copy trading platform for futures, options, and contracts. Mirror real-time trades from top-performing experts with AutoGuard™ risk management, AI signals, and zero commission.",
+    "VelifyTradesPro is the premier copy trading platform for futures, options, and contracts. Mirror real-time trades from top-performing experts with AutoGuard™ risk management, AI signals, and zero commission.",
   keywords: [
-    "VelifyTrades",
-    "VelifyTrades copy trading",
+    "VelifyTradesPro",
+    "VelifyTradesPro copy trading",
     "copy trading platform",
     "copy futures trading",
     "copy options contracts",
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
     "futures copy trading",
     "options copy trading",
   ],
-  authors: [{ name: "VelifyTrades", url: "https://velifytrades.com" }],
-  creator: "VelifyTrades",
-  publisher: "VelifyTrades",
+  authors: [{ name: "VelifyTradesPro", url: "https://velifytradespro.com" }],
+  creator: "VelifyTradesPro",
+  publisher: "VelifyTradesPro",
   category: "Finance",
   robots: {
     index: true,
@@ -60,33 +60,33 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://velifytrades.com",
+    canonical: "https://velifytradespro.com",
   },
   openGraph: {
     type: "website",
-    url: "https://velifytrades.com",
-    siteName: "VelifyTrades",
-    title: "VelifyTrades — Copy Futures, Options & Contracts with Precision",
+    url: "https://velifytradespro.com",
+    siteName: "VelifyTradesPro",
+    title: "VelifyTradesPro — Copy Futures, Options & Contracts with Precision",
     description:
       "Mirror real-time stock and options trades from top-performing traders. Precision, flexibility, and transparency — straight to your fingertips.",
     images: [
       {
-        url: "https://velifytrades.com/opengraph-image.png",
+        url: "https://velifytradespro.com/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "VelifyTrades — Copy Trading Platform",
+        alt: "VelifyTradesPro — Copy Trading Platform",
       },
     ],
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    site: "@VelifyTrades",
-    creator: "@VelifyTrades",
-    title: "VelifyTrades — Copy Futures, Options & Contracts with Precision",
+    site: "@VelifyTradesPro",
+    creator: "@VelifyTradesPro",
+    title: "VelifyTradesPro — Copy Futures, Options & Contracts with Precision",
     description:
       "Mirror real-time stock and options trades from top-performing traders. Precision, flexibility, and transparency — straight to your fingertips.",
-    images: ["https://velifytrades.com/opengraph-image.png"],
+    images: ["https://velifytradespro.com/opengraph-image.png"],
   },
   icons: {
     icon: [
@@ -121,7 +121,7 @@ export default function RootLayout({
         </ThemeProvider>
 
         {/* LiveChat - Smartsupp */}
-        <SmartsuppChat project="VelifyTrades" website="velifytrades.com" color="#17703a" />
+        <SmartsuppChat project="VelifyTradesPro" website="velifytradespro.com" color="#17703a" />
       </body>
     </html>
   );
